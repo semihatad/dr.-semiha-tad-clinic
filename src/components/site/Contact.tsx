@@ -268,9 +268,23 @@ export function Contact() {
           </div>
         </div>
 
-        <div className="mx-auto mt-10 max-w-6xl border-t border-border px-4 py-6 sm:px-6">
-          <p className="text-center text-xs text-muted-foreground">
-            © {new Date().getFullYear()} {CLINIC.name}. {t("contact.copyright")}
+                <div className="mx-auto mt-10 max-w-6xl border-t border-border px-4 py-6 sm:px-6">
+          <p className="flex flex-wrap items-center justify-center gap-x-3 gap-y-1 text-center text-xs text-muted-foreground">
+            <span>
+              © {new Date().getFullYear()} {CLINIC.name}. {t("contact.copyright")}
+            </span>
+            <span aria-hidden="true">·</span>
+            <span>
+              Website by{" "}
+              <a
+                href="https://www.linkedin.com/in/ali-sadi-tu%C4%9F-a3367a3b0"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="underline transition-colors hover:text-primary"
+              >
+                Ali Sadi Tug
+              </a>
+            </span>
           </p>
         </div>
       </footer>
