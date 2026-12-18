@@ -14,9 +14,9 @@ export const CLINIC = {
   instagram: "https://www.instagram.com/dt.semihatad/?utm_source=ig_web_button_share_sheet",
   googleBusiness: "https://www.google.com/search?q=Dt+Semiha+Tad&sourceid=chrome&ie=UTF-8",
   address: "Cemal Gürsel Cad. No:109/1 (Kat:1), Ankaray Dikimevi Durağı Çıkışı, Cebeci - Ankara",
-  hours: "7/24 Açık",
-  openHour: 0,
-  closeHour: 24,
+  hours: "Her gün 10:00 - 22:00",
+  openHour: 10,
+  closeHour: 22,
   mapsEmbed:
     "https://www.google.com/maps?q=" +
     encodeURIComponent("Cemal Gürsel Cad. No:109/1, Cebeci, Ankara") +

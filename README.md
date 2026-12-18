@@ -14,7 +14,7 @@ Pages/Sections (single page scroll):
 
 Navbar — Logo (placeholder for now), klinik adı "Dr. Semiha Tad", navigation links, WhatsApp butonu
 
-Hero — Dr. Semiha'nın fotoğrafı (placeholder), başlık: "Dr. Semiha Tad — Diş Hekimi", alt başlık kısa ve etkileyici, WhatsApp randevu butonu, çalışma saatleri (Her gün 09:00-23:00) ve dinamik "Şu Anda Açık/Kapalı" göstergesi
+Hero — Dr. Semiha'nın fotoğrafı (placeholder), başlık: "Dr. Semiha Tad — Diş Hekimi", alt başlık kısa ve etkileyici, WhatsApp randevu butonu, çalışma saatleri (Her gün 10:00-22:00) ve dinamik "Şu Anda Açık/Kapalı" göstergesi
 
 Hakkımızda — Klinik tanıtımı, klinik fotoğrafları (placeholder), istatistik sayaçları (count-up animasyonlu)
 
@@ -32,7 +32,7 @@ Adres: Cebeci, Cemal Gürsel Cad. No:109 D:11, 06570 Çankaya/Ankara
 
 Telefon: (0312) 319 01 00
 
-Çalışma saatleri: Her gün 09:00 - 23:00
+Çalışma saatleri: Her gün 10:00 - 22:00
 
 Google Maps embed
 

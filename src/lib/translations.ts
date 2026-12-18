@@ -19,7 +19,7 @@ export const TRANSLATIONS = {
       description: "Sağlıklı gülüşler için modern, hijyenik ve konforlu bir klinik deneyimi. Her gün açığız — randevunuzu tek dokunuşla WhatsApp üzerinden alın.",
       btnWhatsapp: "WhatsApp'tan Randevu Al",
       btnPhone: "Bizi Arayın",
-      openHours: "7/24 Açık",
+      openHours: "Her gün 10:00 - 22:00",
       statusOpen: "Şu an Açık",
       statusClosed: "Şu an Kapalı",
     },
@@ -207,7 +207,7 @@ export const TRANSLATIONS = {
         },
         {
           q: "Çalışma saatleriniz nedir?",
-          a: "Kliniğimiz 7/24 açıktır. Gece gündüz, hafta sonu da dahil olmak üzere her zaman hizmetinizdeyiz.",
+          a: "Kliniğimiz hafta sonu da dahil olmak üzere her gün 10:00 - 22:00 saatleri arasında açıktır.",
         },
         {
           q: "Tedavi ücretleri hakkında bilgi alabilir miyim?",
@@ -269,7 +269,7 @@ export const TRANSLATIONS = {
       description: "A modern, hygienic, and comfortable clinic experience for healthy smiles. Open daily — book your appointment with one touch via WhatsApp.",
       btnWhatsapp: "Book via WhatsApp",
       btnPhone: "Call Us",
-      openHours: "Open 24/7",
+      openHours: "Every day 10:00 - 22:00",
       statusOpen: "Open Now",
       statusClosed: "Closed Now",
     },
@@ -457,7 +457,7 @@ export const TRANSLATIONS = {
         },
         {
           q: "What are your working hours?",
-          a: "Our clinic is open 24/7. We are always at your service, including day and night, as well as weekends.",
+          a: "Our clinic is open every day from 10:00 to 22:00, including weekends.",
         },
         {
           q: "Can I get information about treatment fees?",
